@@ -9,6 +9,7 @@ Sukima Apps（Ryohei Sakai）のアプリの、サイトの一番上の階層に
 - `app-ads.txt`: 広告（Google AdMob）の発行元を示すファイル（[app-ads.txt](https://support.google.com/admob/answer/9363762)）。アプリの App Store の掲載にある開発者のサイト（`sakairuh.github.io` の下のサポートのページ）と同じドメインの一番上に置く必要がある
 
 - `sakae-map/`・`sakae-map-support/`: 栄 地下街マップの紹介ページと、サポート・プライバシーポリシー（ほかのアプリのサポートは別リポジトリだが、こちらは作業環境から新しいリポジトリを作れなかったためこのリポジトリに置いている。URL の形は同じ）。アプリ本体は非公開の `sakairuh/sakae-underground-map`
+- `training-log-support/`: 筋トレ記録アプリ「マシン筋トレ帳」のサポート・プライバシーポリシー。アプリ本体は非公開の `sakairuh/training-log`。公開したらトップの一覧と `sitemap.xml` に足す
 - `kotobajan/`: ことば雀の紹介ページ（App Store の掲載のマーケティング URL）。画面の写真は、ストアのスクリーンショットを縮めたもの
 
 各アプリのページ:
