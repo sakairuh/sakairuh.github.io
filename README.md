@@ -10,6 +10,7 @@ Sukima Apps（Ryohei Sakai）のアプリの、サイトの一番上の階層に
 
 - `sakae-map/`・`sakae-map-support/`: 栄 地下街マップの紹介ページと、サポート・プライバシーポリシー（ほかのアプリのサポートは別リポジトリだが、こちらは作業環境から新しいリポジトリを作れなかったためこのリポジトリに置いている。URL の形は同じ）。アプリ本体は非公開の `sakairuh/sakae-underground-map`
 - `training-log-support/`: 筋トレ記録アプリ「マシン筋トレ帳」のサポート・プライバシーポリシー。アプリ本体は非公開の `sakairuh/training-log`。公開したらトップの一覧と `sitemap.xml` に足す
+- `jittoku/`: 十徳ツールの紹介ページ。画面の写真は `sakairuh/jittoku-app` の `store/framed/` を幅540px の JPEG に縮めたもの。サポート・プライバシーポリシーは別リポジトリ `sakairuh/jittoku-support`。日本だけで配信しているので App Store のリンクは `/jp/` を付ける
 - `kotobajan/`: ことば雀の紹介ページ（App Store の掲載のマーケティング URL）。画面の写真は、ストアのスクリーンショットを縮めたもの
 
 各アプリのページ:
@@ -18,3 +19,4 @@ Sukima Apps（Ryohei Sakai）のアプリの、サイトの一番上の階層に
 - 勉強ペースメーカー: [サポート](https://sakairuh.github.io/pacekei-support/)
 - もじっこ: [サポート](https://sakairuh.github.io/mojikko-support/)
 - 栄 地下街マップ: [紹介](https://sakairuh.github.io/sakae-map/)（[サポート](https://sakairuh.github.io/sakae-map-support/)、[プライバシーポリシー](https://sakairuh.github.io/sakae-map-support/privacy.html)）
+- 十徳ツール: [紹介](https://sakairuh.github.io/jittoku/)（[サポート](https://sakairuh.github.io/jittoku-support/)、[プライバシーポリシー](https://sakairuh.github.io/jittoku-support/privacy.html)）
