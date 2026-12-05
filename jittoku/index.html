@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十徳ツール - 仕事と暮らしの小道具｜QR・時計・計算・変換をひとつに（iPhone アプリ）</title>
+<meta name="description" content="「十徳ツール」は、QRコードの作成・読み取り、時計・タイマー、日付計算、文字数カウント、JSON整形など、仕事や暮らしで使う小道具21本をまとめた無料の iPhone アプリです。端末の中だけで動き、入力した内容はどこにも送信しません。広告・アカウント登録なし。">
+<link rel="canonical" href="https://sakairuh.github.io/jittoku/">
+<meta property="og:title" content="十徳ツール - 仕事と暮らしの小道具">
+<meta property="og:description" content="QR・時計・計算・変換をひとつに。ちょっとした作業に使う小道具21本をまとめた iPhone アプリ。">
+<meta property="og:image" content="https://sakairuh.github.io/jittoku/img/icon.png">
+<meta property="og:url" content="https://sakairuh.github.io/jittoku/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="十徳ツール">
+<meta property="og:locale" content="ja_JP">
+<meta name="apple-itunes-app" content="app-id=6842286597">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "十徳ツール - 仕事と暮らしの小道具",
+  "alternateName": ["十徳ツール", "じっとくツール"],
+  "description": "QRコードの作成・読み取り、時計・タイマー、日付計算、文字数カウントなど、仕事や暮らしで使う小道具21本をまとめた iPhone アプリ。",
+  "url": "https://sakairuh.github.io/jittoku/",
+  "image": "https://sakairuh.github.io/jittoku/img/icon.png",
+  "screenshot": "https://sakairuh.github.io/jittoku/img/01-home.jpg",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "ja",
+  "installUrl": "https://apps.apple.com/jp/app/id6842286597",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+  "author": { "@type": "Person", "name": "Ryohei Sakai" }
+}
+</script>
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+:root {
+  --bg: #f6f3ee;
+  --card: #fff;
+  --text: #2b2723;
+  --muted: #7a7168;
+  --accent: #8a5a2b;
+  --line: #e4ddd3;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+}
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+a { color: var(--accent); }
+header { display: flex; gap: 16px; align-items: center; }
+header img { width: 88px; height: 88px; border-radius: 20px; border: 1px solid var(--line); flex: none; }
+header h1 { font-size: 1.6rem; margin: 0; line-height: 1.4; }
+header h1 span { display: inline-block; font-size: 1rem; font-weight: normal; color: var(--muted); }
+header nav { font-size: 0.95rem; margin-top: 4px; }
+.catch { font-size: 1.1rem; margin: 24px 0 8px; }
+.catch span { display: inline-block; }
+.store { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; margin: 12px 0 0; color: var(--muted); font-size: 0.95rem; }
+.store a { display: inline-block; line-height: 0; }
+h2 { font-size: 1.15rem; margin: 2.2em 0 0.8em; }
+.shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 0 12px; margin: 24px -16px 0; padding-left: 16px; padding-right: 16px; }
+.shots img { flex: none; width: 220px; height: auto; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; background: var(--card); }
+.points { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.points li { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; }
+.points strong { color: var(--accent); }
+.tools { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.tools section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+.tools h3 { font-size: 1.05rem; margin: 0 0 4px; }
+.tools ul { margin: 0; padding-left: 1.2em; }
+.note { color: var(--muted); font-size: 0.9rem; }
+footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 480px) {
+  header img { width: 64px; height: 64px; border-radius: 15px; }
+  header h1 { font-size: 1.35rem; }
+  .shots img { width: 180px; }
+}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <img src="img/icon.png" alt="十徳ツールのアイコン" width="88" height="88">
+  <div>
+    <h1>十徳ツール <span>仕事と暮らしの小道具</span></h1>
+    <nav><a href="https://sakairuh.github.io/jittoku-support/">サポート</a> ・ <a href="https://sakairuh.github.io/jittoku-support/privacy.html">プライバシーポリシー</a> ・ <a href="../">Sukima Apps</a></nav>
+  </div>
+</header>
+
+<p class="catch"><span>QRコード、時計、計算、変換。</span><span>ちょっとした作業に使う小道具21本を、</span><span>ひとつのアプリにまとめました。</span></p>
+<p class="store"><a href="https://apps.apple.com/jp/app/apple-store/id6842286597?pt=129559225&amp;ct=app-intro-page&amp;mt=8"><img src="img/app-store-badge.svg" alt="App Store からダウンロード" width="109" height="40"></a><span>iPhone 向け・無料（広告・アプリ内課金なし）</span></p>
+
+<div class="shots">
+  <img src="img/01-home.jpg" alt="21の小道具を、ひとつに。ホーム画面。最近使ったツールと、時計・時間などの分類ごとのツール一覧" width="540" height="1173">
+  <img src="img/02-qrcode.jpg" alt="QRコードを作る・読む。「本日のランチメニュー」という見出し付きのQRコードを作った画面" width="540" height="1173" loading="lazy">
+  <img src="img/03-clock.jpg" alt="大きな時計を全画面で。秒まで表示する時計" width="540" height="1173" loading="lazy">
+  <img src="img/04-char-count.jpg" alt="文字数をその場で。入力した文章の文字数・行数・バイト数・原稿用紙換算" width="540" height="1173" loading="lazy">
+  <img src="img/05-date-calc.jpg" alt="営業日もすぐわかる。2つの日付のあいだの日数と、土日と祝日を除いた営業日数" width="540" height="1173" loading="lazy">
+  <img src="img/06-dice.jpg" alt="サイコロ・くじ引き。1から好きな数までの中からランダムに選ぶ" width="540" height="1173" loading="lazy">
+  <img src="img/07-career.jpg" alt="学歴・職歴を年表に。生まれ年から入学・卒業の年を和暦つきで並べる" width="540" height="1173" loading="lazy">
+</div>
+
+<h2>特長</h2>
+<ul class="points">
+  <li><strong>端末の中だけで動く</strong>：入力した文字、カメラの映像、選んだ画像は、どこにも送信しません。データの収集もしていません。</li>
+  <li><strong>オフラインで使える</strong>：インターネットにつながっていなくても、すべてのツールが使えます。</li>
+  <li><strong>広告・登録なし</strong>：無料で、広告もアカウント登録もアプリ内課金もありません。</li>
+  <li><strong>すぐ見つかる</strong>：ホームには最近使ったツールが並び、検索欄から名前で探せます。</li>
+</ul>
+
+<h2>入っているツール（21本）</h2>
+<div class="tools">
+  <section>
+    <h3>時計・時間</h3>
+    <ul>
+      <li>シンプル時計：大きな数字の時計、タイマー、ストップウォッチ。全画面のあいだは画面が消えません</li>
+      <li>ポモドーロタイマー：25分集中・5分休憩。アプリを閉じても終わる時刻に通知</li>
+      <li>タイムゾーン：海外の現地時間と時差</li>
+      <li>日付計算：2つの日付の日数と営業日数（土日・祝日を除く）、○日後・○営業日後</li>
+      <li>Unix時間変換、和暦・西暦変換、学歴・職歴の年表</li>
+    </ul>
+  </section>
+  <section>
+    <h3>テキスト</h3>
+    <ul>
+      <li>QRコード作成・読み取り：見出し付きの画像で写真に保存。カメラや画像から読み取り</li>
+      <li>文字数カウント：文字数・行数・バイト数・原稿用紙換算</li>
+      <li>全角・半角変換、テキスト差分比較</li>
+    </ul>
+  </section>
+  <section>
+    <h3>開発</h3>
+    <ul>
+      <li>JSON整形、Base64・URLエンコード、UUID・パスワード生成、ハッシュ計算（SHA-256 など）</li>
+      <li>cron式の解説、正規表現テスター、サブネット計算</li>
+      <li>サイコロ：1〜好きな数から、複数個・重複なしでも</li>
+    </ul>
+  </section>
+  <section>
+    <h3>変換</h3>
+    <ul>
+      <li>データ量・転送時間</li>
+      <li>カラーコード変換（HEX・RGB・HSL・OKLCH）</li>
+    </ul>
+  </section>
+</div>
+
+<p class="store"><a href="https://apps.apple.com/jp/app/apple-store/id6842286597?pt=129559225&amp;ct=app-intro-page&amp;mt=8"><img src="img/app-store-badge.svg" alt="App Store からダウンロード" width="109" height="40"></a><span>日本の App Store で配信中</span></p>
+
+<p class="note">「QRコード」は株式会社デンソーウェーブの登録商標です。</p>
+
+<footer>
+  <p><a href="https://sakairuh.github.io/jittoku-support/">サポート・お問い合わせ</a> ・ <a href="https://sakairuh.github.io/jittoku-support/privacy.html">プライバシーポリシー</a> ・ <a href="../">Sukima Apps のアプリ一覧</a></p>
+  <p>© 2026 Sukima Apps（Ryohei Sakai）</p>
+</footer>
+
+</main>
+</body>
+</html>
