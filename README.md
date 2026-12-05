@@ -9,7 +9,7 @@ Sukima Apps（Ryohei Sakai）のアプリの、サイトの一番上の階層に
 - `app-ads.txt`: 広告（Google AdMob）の発行元を示すファイル（[app-ads.txt](https://support.google.com/admob/answer/9363762)）。アプリの App Store の掲載にある開発者のサイト（`sakairuh.github.io` の下のサポートのページ）と同じドメインの一番上に置く必要がある
 
 - `sakae-map/`・`sakae-map-support/`: 栄 地下街マップの紹介ページと、サポート・プライバシーポリシー（ほかのアプリのサポートは別リポジトリだが、こちらは作業環境から新しいリポジトリを作れなかったためこのリポジトリに置いている。URL の形は同じ）。アプリ本体は非公開の `sakairuh/sakae-underground-map`
-- `training-log-support/`: 筋トレ記録アプリ「マシン筋トレ帳」のサポート・プライバシーポリシー。アプリ本体は非公開の `sakairuh/training-log`。公開したらトップの一覧と `sitemap.xml` に足す
+- `training-log/`・`training-log-support/`: 筋トレ記録アプリ「マシン筋トレ帳」の紹介ページと、サポート・プライバシーポリシー。アプリ本体は非公開の `sakairuh/training-log`。紹介ページの画面の写真は、ストアのスクリーンショット（Mac mini の `~/dev/training-log-store-shots/`）を幅540px の JPEG に縮めたもの。日本だけで配信しているので App Store のリンクは `/jp/` を付ける
 - `jittoku/`: 十徳ツールの紹介ページ。画面の写真は `sakairuh/jittoku-app` の `store/framed/` を幅540px の JPEG に縮めたもの。サポート・プライバシーポリシーは別リポジトリ `sakairuh/jittoku-support`。日本だけで配信しているので App Store のリンクは `/jp/` を付ける
 - `kotobajan/`: ことば雀の紹介ページ（App Store の掲載のマーケティング URL）。画面の写真は、ストアのスクリーンショットを縮めたもの
 
@@ -19,4 +19,5 @@ Sukima Apps（Ryohei Sakai）のアプリの、サイトの一番上の階層に
 - 勉強ペースメーカー: [サポート](https://sakairuh.github.io/pacekei-support/)
 - もじっこ: [サポート](https://sakairuh.github.io/mojikko-support/)
 - 栄 地下街マップ: [紹介](https://sakairuh.github.io/sakae-map/)（[サポート](https://sakairuh.github.io/sakae-map-support/)、[プライバシーポリシー](https://sakairuh.github.io/sakae-map-support/privacy.html)）
+- マシン筋トレ帳: [紹介](https://sakairuh.github.io/training-log/)（[サポート](https://sakairuh.github.io/training-log-support/)、[プライバシーポリシー](https://sakairuh.github.io/training-log-support/privacy.html)）
 - 十徳ツール: [紹介](https://sakairuh.github.io/jittoku/)（[サポート](https://sakairuh.github.io/jittoku-support/)、[プライバシーポリシー](https://sakairuh.github.io/jittoku-support/privacy.html)）

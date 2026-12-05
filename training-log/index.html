@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>マシン筋トレ帳 - シート高まで覚えてる、ジム記録（iPhone アプリ）</title>
+<meta name="description" content="「マシン筋トレ帳」は、ジムのマシントレーニングを手早く記録する iPhone アプリです。前回の重さ・回数・シート高が最初から入っているので、変わったところだけ直せばおしまい。マシンのイラストと使い方、グラフ、体組成の記録、ヘルスケア連携。記録は iPhone の中だけに保存し、広告・アカウント登録なし。">
+<link rel="canonical" href="https://sakairuh.github.io/training-log/">
+<meta property="og:title" content="マシン筋トレ帳 - シート高まで覚えてる、ジム記録">
+<meta property="og:description" content="前回の重さ・回数・シート高が最初から入っている、ジムのマシントレーニングの記録アプリ。">
+<meta property="og:image" content="https://sakairuh.github.io/training-log/img/icon.png">
+<meta property="og:url" content="https://sakairuh.github.io/training-log/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="マシン筋トレ帳">
+<meta property="og:locale" content="ja_JP">
+<meta name="apple-itunes-app" content="app-id=6841724464">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "マシン筋トレ帳",
+  "alternateName": ["マシン筋トレ帳 - シート高まで覚えてる、ジム記録"],
+  "description": "ジムのマシントレーニングを手早く記録する iPhone アプリ。前回の重さ・回数・シート高から直すだけで記録でき、体組成の記録とグラフ、ヘルスケア連携にも対応。",
+  "url": "https://sakairuh.github.io/training-log/",
+  "image": "https://sakairuh.github.io/training-log/img/icon.png",
+  "screenshot": "https://sakairuh.github.io/training-log/img/01-record.jpg",
+  "operatingSystem": "iOS",
+  "applicationCategory": "HealthApplication",
+  "inLanguage": "ja",
+  "installUrl": "https://apps.apple.com/jp/app/id6841724464",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+  "author": { "@type": "Person", "name": "Ryohei Sakai" }
+}
+</script>
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+:root {
+  --bg: #f6f3ee;
+  --card: #fff;
+  --text: #2b2723;
+  --muted: #7a7168;
+  --accent: #8a5a2b;
+  --line: #e4ddd3;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+}
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+a { color: var(--accent); }
+header { display: flex; gap: 16px; align-items: center; }
+header img { width: 88px; height: 88px; border-radius: 20px; border: 1px solid var(--line); flex: none; }
+header h1 { font-size: 1.6rem; margin: 0; line-height: 1.4; }
+header h1 span { display: inline-block; font-size: 1rem; font-weight: normal; color: var(--muted); }
+header nav { font-size: 0.95rem; margin-top: 4px; }
+.catch { font-size: 1.1rem; margin: 24px 0 8px; }
+.catch span { display: inline-block; }
+.store { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; margin: 12px 0 0; color: var(--muted); font-size: 0.95rem; }
+.store a { display: inline-block; line-height: 0; }
+h2 { font-size: 1.15rem; margin: 2.2em 0 0.8em; }
+.shots { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 0 12px; margin: 24px -16px 0; padding-left: 16px; padding-right: 16px; }
+.shots img { flex: none; width: 220px; height: auto; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; background: var(--card); }
+.points { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.points li { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; }
+.points strong { color: var(--accent); }
+.fit { margin: 0; padding-left: 1.2em; }
+.faq dt { font-weight: bold; margin-top: 1em; }
+.faq dd { margin: 0; }
+.note { color: var(--muted); font-size: 0.9rem; }
+footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 480px) {
+  header img { width: 64px; height: 64px; border-radius: 15px; }
+  header h1 { font-size: 1.35rem; }
+  .shots img { width: 180px; }
+}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <img src="img/icon.png" alt="マシン筋トレ帳のアイコン" width="88" height="88">
+  <div>
+    <h1>マシン筋トレ帳 <span>シート高まで覚えてる、ジム記録</span></h1>
+    <nav><a href="https://sakairuh.github.io/training-log-support/">サポート</a> ・ <a href="https://sakairuh.github.io/training-log-support/privacy.html">プライバシーポリシー</a> ・ <a href="../">Sukima Apps</a></nav>
+  </div>
+</header>
+
+<p class="catch"><span>「前回って何kgだったっけ…」と</span><span>マシンの前で固まる時間を、おしまいに。</span><span>前回の重さ・回数・シート高が最初から入っているので、</span><span>変わったところだけ直せば記録できます。</span></p>
+<p class="store"><a href="https://apps.apple.com/jp/app/apple-store/id6841724464?pt=129559225&amp;ct=app-intro-page&amp;mt=8"><img src="img/app-store-badge.svg" alt="App Store からダウンロード" width="109" height="40"></a><span>iPhone 向け・無料（2日分の記録まで。以降は買い切り300円）</span></p>
+
+<div class="shots">
+  <img src="img/01-record.jpg" alt="記録する画面。今週ジムに行った回数と、チェストプレス・ラットプルダウンなどマシンのイラスト付きの一覧。記録済みの種目には前回の重さと回数" width="540" height="1173">
+  <img src="img/02-input.jpg" alt="チェストプレスの入力画面。前回の記録とシート高4が入っていて、セットごとに重さと回数を＋−で直せる" width="540" height="1173" loading="lazy">
+  <img src="img/03-howto.jpg" alt="チェストプレスのイラストと、使い方・注意点の表示" width="540" height="1173" loading="lazy">
+  <img src="img/04-graph.jpg" alt="種目ごとの最大重量と合計ボリュームの推移グラフ" width="540" height="1173" loading="lazy">
+  <img src="img/05-body.jpg" alt="体組成の記録画面。体重・体脂肪率・筋肉量の入力と推移グラフ、iPhone のヘルスケアとの連携ボタン" width="540" height="1173" loading="lazy">
+</div>
+
+<h2>特長</h2>
+<ul class="points">
+  <li><strong>前回の値から、直すだけ</strong>：種目を開くと、前回の重さ・回数・セット数が最初から入っています。同じならそのまま、1枚増やしたなら＋を押すだけ。入力するたびに自動で保存されます。</li>
+  <li><strong>シート高も覚えておく</strong>：「シート高 4」「アーム位置 6」のような、マシンごとの調整位置も一緒に記録。座ってから合わせ直す手間がなくなります。</li>
+  <li><strong>絵で選べる</strong>：チェストプレス、ラットプルダウン、レッグプレスなど、ジムでおなじみのマシンをイラスト付きで用意しました。名前がうろ覚えでも、見た目で選べます。使い方と注意点もイラストと一緒に大きく出ます。リストにない種目も追加できます。</li>
+  <li><strong>続いているかが分かる</strong>：今週ジムに行った回数が画面のいちばん上に。種目ごとの最大重量と合計ボリュームの推移はグラフで見られます。</li>
+  <li><strong>体組成もまとめて</strong>：体重・体脂肪率・筋肉量を記録してグラフに。iPhone の「ヘルスケア」と連携すれば、体重計で測った体重と体脂肪率を取り込めます（手で入れた値は上書きしません）。</li>
+  <li><strong>記録は iPhone の中だけ</strong>：アカウント登録も広告もありません。記録はどこにも送信されず、電波の届かない地下のジムでも動きます。機種変更に備えて、ファイルに書き出しておくこともできます。</li>
+</ul>
+
+<h2>こんな人に</h2>
+<ul class="fit">
+  <li>フリーウェイトより、マシン派</li>
+  <li>前回の重さをメモ帳で管理していて、さかのぼるのに疲れた</li>
+  <li>昼休みや仕事帰りに、短い時間でサッと回りたい</li>
+  <li>「シート高いくつだっけ」を毎回やっている</li>
+</ul>
+
+<h2>料金</h2>
+<p>2日分の記録までは無料で、すべての機能を試せます。3日目以降も続けて記録するには、アプリ内課金「無制限に記録」（300円・買い切り）をご購入ください。月額料金はかかりません。体組成の記録とグラフは無料のままお使いいただけます。</p>
+
+<h2>よくある質問</h2>
+<dl class="faq">
+  <dt>記録はどこに保存されますか？</dt>
+  <dd>お使いの iPhone の中だけです。アカウント登録は不要で、記録がインターネットに送られることはありません。</dd>
+  <dt>機種変更したら記録を引き継げますか？</dt>
+  <dd>iCloud バックアップからの復元で引き継がれます。「履歴」タブの「書き出す」でファイルに保存し、新しい iPhone で「ファイルから復元」することもできます。</dd>
+  <dt>購入済みなのに制限が出ます。</dt>
+  <dd>「履歴」タブの「ご購入」で「購入を復元する」を押してください。そのほかのご質問は<a href="https://sakairuh.github.io/training-log-support/">サポートのページ</a>をご覧ください。</dd>
+</dl>
+
+<p class="store"><a href="https://apps.apple.com/jp/app/apple-store/id6841724464?pt=129559225&amp;ct=app-intro-page&amp;mt=8"><img src="img/app-store-badge.svg" alt="App Store からダウンロード" width="109" height="40"></a><span>日本の App Store で配信中</span></p>
+
+<p class="note">アプリ内のマシンのイラストは、開発者が自作したものです。</p>
+
+<footer>
+  <p><a href="https://sakairuh.github.io/training-log-support/">サポート・お問い合わせ</a> ・ <a href="https://sakairuh.github.io/training-log-support/privacy.html">プライバシーポリシー</a> ・ <a href="../">Sukima Apps のアプリ一覧</a></p>
+  <p>© 2026 Sukima Apps（Ryohei Sakai）</p>
+</footer>
+
+</main>
+</body>
+</html>
