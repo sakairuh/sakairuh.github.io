@@ -128,6 +128,22 @@ function evaluateYaku(words, lookup) {
 	search(0);
 	return best;
 }
+/** 役満になる局の状況の役（天和・地和。docs/spec.md「点数」） */
+const YAKUMAN_BONUSES = ["tenhou", "chiihou"];
+/** 局の状況の役に役満（天和・地和）があるか */
+const hasBonusYakuman = (bonuses) => bonuses.some((b) => YAKUMAN_BONUSES.includes(b));
+/**
+* アガリの役。カテゴリの役（evaluateYaku）に、天和・地和の役満を重ねる。カテゴリの役満と重なれば1つ上げ、ダブル役満を上限にする。
+* 点数・結果の札・演出・実績はこれで見る
+*/
+function winYaku(result, lookup) {
+	const yaku = evaluateYaku(result.words, lookup);
+	if (!hasBonusYakuman(result.bonuses)) return yaku;
+	return {
+		...yaku,
+		yakuman: yaku.yakuman === 0 ? 1 : 2
+	};
+}
 /**
 * 手牌でできている語（単語になった枠と公開した語）の役を、結果の札と同じ割り当てで返す。
 * できている語だけから出すので、まだ見つけていない語のヒントにはならない
@@ -149,4 +165,4 @@ function handYaku(words, lookup) {
 	});
 }
 //#endregion
-export { HAN, YAKUMAN_COUNT, createCategoryLookup, evaluateYaku, handYaku };
+export { HAN, YAKUMAN_BONUSES, YAKUMAN_COUNT, createCategoryLookup, evaluateYaku, handYaku, hasBonusYakuman, winYaku };
